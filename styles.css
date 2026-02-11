@@ -1,0 +1,8 @@
+
+body{font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial; line-height:1.6; margin:0; padding:0; color:#111}
+.site-header{background:#f7f7f7;padding:1rem;border-bottom:1px solid #e5e5e5}
+.site-header h1{margin:0;font-size:1.25rem}
+.content{padding:1rem;max-width:900px;margin:0 auto}
+.nav-btn{margin:0 .5rem;text-decoration:none;padding:.4rem .6rem;border:1px solid #ddd;border-radius:6px}
+.toc a{margin-right:.5rem;text-decoration:none;color:inherit}
+footer{padding:1rem;text-align:center;font-size:.9rem;color:#666;background:#fafafa;border-top:1px solid #eee}
